@@ -217,7 +217,7 @@ class Game():
         del self.globals.timer.timers[:]
 
         # set current stage to 0
-        self.stage = 1
+        self.stage = 4
 
         self.animateIntroScreen()
 

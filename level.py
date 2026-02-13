@@ -42,6 +42,7 @@ class Level():
         self.tile_froze = tile_images[6]
 
         self.obstacle_rects = []
+        self.player_obstacle_rects = []
 
         level_nr = 1 if level_nr == None else level_nr % 35
         if level_nr == 0:
@@ -144,9 +145,10 @@ class Level():
         self.obstacle_rects = [self.globals.castle.rect]
 
         for tile in self.mapr:
-            # if tile.type in (self.TILE_BRICK, self.TILE_STEEL, self.TILE_WATER):
-            if tile.type in (self.TILE_BRICK, self.TILE_STEEL):
+            if tile.type in (self.TILE_BRICK, self.TILE_STEEL, self.TILE_WATER):
                 self.obstacle_rects.append(tile)
+            if tile.type in ():
+                self.player_obstacle_rects.append(tile)
 
     def buildFortress(self, tile):
         """ Build walls around castle made from tile """

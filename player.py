@@ -86,7 +86,7 @@ class Player(Tank):
 		player_rect = pygame.Rect(new_position, [26, 26])
 
 		# collisions with tiles
-		if player_rect.collidelist(self.level.obstacle_rects) != -1:
+		if player_rect.collidelist(self.level.player_obstacle_rects) != -1:
 			return
 
 		# collisions with other players
